@@ -1,0 +1,15 @@
+{
+  "root": ".",
+  "state": "../../.copycat/example-html",
+  "pages": [
+    {
+      "name": "Seed swap",
+      "selector": "main",
+      "serve": { "dir": "site", "path": "/seed-swap/" },
+      "conflicts": "file",
+      "sources": [
+        { "file": "site/index.html", "html": true, "sourceView": true, "scope": "main", "attributes": ["alt", "title"] }
+      ]
+    }
+  ]
+}

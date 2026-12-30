@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pair Copycat</title>
+<link rel="stylesheet" href="options.css"><main><span class="mark">cc.</span><h1>Pair your companion.</h1>
+<p>Copycat saves edits to your repository through a companion you control.</p>
+<form><label>Companion URL<input name="endpoint" type="url" value="http://127.0.0.1:8940" required></label>
+<label>Pairing key<input name="token" type="password" required autocomplete="off"></label>
+<p class="hint">The key is in <code>.copycat/token</code> beside the companion’s source.</p>
+<button>Connect companion</button><p id="status" role="status"></p></form>
+<p>Then open your page and click the Copycat extension, or press Alt + Shift + E.</p></main>
+<script src="options.js"></script></html>

@@ -1,0 +1,7 @@
+node_modules/
+.copycat/
+copycat.local.json
+test-results/
+.DS_Store
+*.log
+examples/markdown/site/

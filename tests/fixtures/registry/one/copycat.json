@@ -1,0 +1,8 @@
+{
+  "pages": [{
+    "name": "Seed packets",
+    "selector": "main",
+    "serve": { "dir": "site", "path": "/doc/" },
+    "sources": [{ "file": "content.md", "markdown": true, "sourceView": true }]
+  }]
+}

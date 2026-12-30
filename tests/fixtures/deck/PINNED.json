@@ -1,0 +1,21 @@
+{
+  "about": "The deck fixture uses the real artoo-deck library files, copied from Artoo (src/artoo/libraries/deck/assets) and pinned here by hash. site/lib/artoo-deck is 0.2.0, the first version an editor can tell about added, removed or reordered slides; artoo-deck-0.1.0/deck.js is the version before it, kept to prove that an older deck still edits.",
+  "files": {
+    "site/lib/artoo-deck/deck.js": {
+      "version": "0.2.0",
+      "sha256": "3e86f8a0d228114bfc34ad44b96fcc3c325cccfe4867295f09d63400d7cfcec0"
+    },
+    "site/lib/artoo-deck/deck.css": {
+      "version": "0.2.0",
+      "sha256": "1a8578ef0c4010bfd6458fc73ec2e7698e7bd2a29845f47d04cce60631060cf2"
+    },
+    "site/lib/artoo-deck/favicon.svg": {
+      "version": "0.2.0",
+      "sha256": "1df47bce2aca85f12d5664088f1001a1ef8a50a0e2d9e369868248e16099975a"
+    },
+    "artoo-deck-0.1.0/deck.js": {
+      "version": "0.1.0",
+      "sha256": "ed222e11ea03d874862f67bdf0ba0e8226c657cf391596b8b623598f751056ff"
+    }
+  }
+}

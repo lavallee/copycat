@@ -1,0 +1,15 @@
+{
+  "root": "./fixtures/site",
+  "pages": [
+    {
+      "url": "https://example.com/notes/a-small-kitchen-garden/",
+      "name": "A small kitchen garden",
+      "selector": "article.essay",
+      "sources": [
+        { "file": "lib/notes.ts", "record": "a-small-kitchen-garden", "fields": ["title", "deck", "paragraphs"] },
+        { "file": "app/notes/kitchen-garden.tsx", "jsx": true }
+      ],
+      "preview": "fixtures/article.html"
+    }
+  ]
+}

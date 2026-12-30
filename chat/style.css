@@ -1,0 +1,29 @@
+@import "tailwindcss" source(none);
+@import "@lyra-forge/leyline/theme.css";
+@source "../node_modules/@lyra-forge/leyline/src";
+@source "./";
+:host { font-size:14px; font-family:ui-sans-serif,system-ui,-apple-system,sans-serif; }
+.toucan-ui { font-family:ui-sans-serif,system-ui,-apple-system,sans-serif; }
+
+[data-slot="chat-dock"] { pointer-events:auto; border-radius:12px; box-shadow:0 6px 30px #1d1a1433; }
+.toucan-dock-handle:hover,.toucan-dock-handle:focus-visible { background:var(--color-primary); opacity:.4; }
+
+.copycat-chat-stage { background:transparent; }
+
+[data-slot="popover-content"] { pointer-events:auto; }
+
+/* On a phone the panel is a bottom sheet (Sheet in entry.tsx): full width, flush with the
+   bottom edge or the keyboard, with a grabber. Touch targets are at least 44px, and text
+   fields at least 16px so iOS does not zoom the page when one takes focus. */
+[data-slot="chat-dock"][data-dock="sheet"] { border-radius:16px 16px 0 0; border-top:1px solid var(--color-border); box-shadow:0 -6px 30px #1d1a1433; padding-bottom:env(safe-area-inset-bottom,0px); padding-left:env(safe-area-inset-left,0px); padding-right:env(safe-area-inset-right,0px); }
+.copycat-sheet-grabber { flex:none; display:flex; align-items:center; justify-content:center; height:18px; margin-bottom:-4px; touch-action:none; cursor:ns-resize; position:relative; outline:none; }
+/* The touch area: 88 by 44, centred, so it stops short of the header's buttons. */
+.copycat-sheet-grabber::after { content:""; position:absolute; top:-6px; bottom:-20px; left:50%; width:88px; margin-left:-44px; }
+.copycat-sheet-grabber span { width:40px; height:4px; border-radius:2px; background:color-mix(in oklab, var(--color-foreground) 28%, transparent); }
+.copycat-sheet-grabber:focus-visible span { background:var(--color-primary); }
+[data-dock="sheet"] header { touch-action:none; }
+@media (max-width: 767px), (pointer: coarse) {
+  .toucan-ui button, .toucan-ui [role="button"], .toucan-ui summary { min-height:44px; min-width:44px; }
+  .toucan-ui textarea, .toucan-ui input { font-size:16px; }
+  [data-slot="popover-content"] { max-width:calc(100vw - 16px); max-height:70vh; overflow:auto; }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "copycat",
+  "version": "0.11.0",
+  "private": true,
+  "type": "module",
+  "description": "Edit a web page where you read it, review the changes, and save them to its Markdown, HTML or TSX source.",
+  "license": "MIT",
+  "author": "Marc Lavallee",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavallee/copycat.git"
+  },
+  "homepage": "https://github.com/lavallee/copycat#readme",
+  "bugs": {
+    "url": "https://github.com/lavallee/copycat/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "example": "node examples/markdown/build.mjs && COPYCAT_CONFIG=examples/markdown/copycat.json node src/server.js",
+    "example:html": "COPYCAT_CONFIG=examples/html/copycat.json node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.js && node tests/live-browser.js && node tests/shared-browser.js && node tests/stream-browser.js && node tests/mobile-browser.js && node tests/publish-browser.js && node tests/deck-browser.js",
+    "test:extension": "node tests/extension.js",
+    "check": "for f in src/*.js bin/*.mjs extension/*.js web/app.js web/host.js tests/*.js scripts/*.js examples/*/*.mjs; do node --check $f || exit 1; done",
+    "build:chat": "node scripts/build-chat.js",
+    "package:extension": "node scripts/package-extension.js"
+  },
+  "dependencies": {
+    "@lyra-forge/leyline": "file:vendor/lyra-forge-leyline-0.10.0.tgz",
+    "entities": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5"
+  }
+}

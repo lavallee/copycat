@@ -1,0 +1,9 @@
+{
+  "name": "@lyra-forge/leyline",
+  "version": "0.10.0",
+  "source": "https://github.com/lavallee/leyline.git",
+  "revision": "4c7dd776a6d0e88bf48db62a90963ed9cc2e945b",
+  "directory": ".",
+  "artifact": "lyra-forge-leyline-0.10.0.tgz",
+  "integrity": "sha512-7qur4LessaRK+i+1J3o4zxpfY9hzxrSs6+G3Em83y3opKqtiCoVkXRGFO0xjOd4TvSvyLZ5oFR+cU5V5UoI87A=="
+}

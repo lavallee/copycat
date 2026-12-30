@@ -1,0 +1,18 @@
+{
+  "root": ".",
+  "state": "../../.copycat/example-markdown",
+  "pages": [
+    {
+      "name": "Growing tomatoes",
+      "selector": "main",
+      "serve": { "dir": "site", "path": "/tomatoes/" },
+      "conflicts": "file",
+      "comments": "comments.json",
+      "sources": [
+        { "file": "content.md", "markdown": true, "live": true, "sourceView": true, "scope": "article", "exclude": "article > h1" }
+      ],
+      "assets": { "dir": "assets", "url": "assets/" },
+      "build": { "command": ["node", "build.mjs"], "timeout": 60 }
+    }
+  ]
+}
